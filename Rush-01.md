@@ -1,0 +1,48 @@
+# Basic Data Stucture:
+
+```
+char line[4]
+```
+is used to store
+
+* **permutations** of rows and columns,
+* **The rows** of a matrix
+
+Set it via
+```
+set_line(char* line, char* str)
+```
+e.g. `set_line(row[0], "1423")` for setting the first row of a matrix, or  
+`set_line(col_permut, "1023")` for setting a column (or row) permutation.
+
+
+# Method for generating all 4x4 Latin Squares
+
+## Basic Matrices
+
+All of the 576 Latin Squares can / will be generated from the following four basic matrices, by applying certain row permutations and column permutations on them. These are:
+
+`B_1 = ...`
+...
+
+## Our algorithm
+
+We
+* Generate all Latin squares from the Basic Matrices by applying suitable permutations on their rows and columns, respectively.
+* We calculate the outer boundary and compare it with the user input.
+* If during this process we have a match, we have found a solution and print it and stop.  
+  Else we have no solution and print `Error` followed by a newline.
+
+So our algorithm reads in Pseudo-code:
+
+```
+For every Basic Matrix B do:
+   For each row-permutations row_perm from `0123`, `0132`, `0213`, `0231`, `0312`, `0321` do:
+      Permute the rows of B: C = permut_rows(row_perm, B)
+      For each column permutation col_perm (all 4! = 24) do:
+         Permute the columns of C: D = permut_cols(col_perm, C)
+         
+
+
+
+
