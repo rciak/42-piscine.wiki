@@ -6,7 +6,8 @@ char line[4]
 is used to store
 
 * **permutations** of rows and columns,
-* **The rows** of a matrix
+* **The rows** of a matrix,
+* each of the four **outer boundaries** given by the user.
 
 Set it via
 ```
@@ -37,12 +38,13 @@ So our algorithm reads in Pseudo-code:
 
 ```
 For every Basic Matrix B do:
-   For each row-permutations row_perm from `0123`, `0132`, `0213`, `0231`, `0312`, `0321` do:
-      Permute the rows of B: C = permut_rows(row_perm, B)
-      For each column permutation col_perm (all 4! = 24) do:
-         Permute the columns of C: D = permut_cols(col_perm, C)
-         
+   For each row-permutations `row_perm` from `0123`, `0132`, `0213`, `0231`, `0312`, `0321` do:
+      Permute the rows of B: `C = permut_rows(row_perm, B)`
+      For each column permutation `col_perm` (all 4! = 24) do:
+         Permute the columns of C: `D = permut_cols(col_perm, C)`
+         Calculate the four outer boundaries `N`, `E`, `S`, `W` of `D` and  compare them with the user input:
+         If all outer boundaries `N`, `E`, `S`, `W` match their corresponding counterpart from the user input
+           print `D` (followed by a newline)
+           stop
 
-
-
-
+Print `Error`
