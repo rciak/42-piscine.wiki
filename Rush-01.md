@@ -26,6 +26,14 @@ All of the 576 Latin Squares can / will be generated from the following four bas
 `B_1 = ...`
 ...
 
+## Notation for Permutations
+
+2134 
+-->
+1234
+2431
+(upwards: Col 2 goes to Col 1 ... Col 4 to Col 2....)
+
 ## Our algorithm
 
 We
