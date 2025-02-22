@@ -19,5 +19,5 @@
       ```
       char arr_src[20];
       char arr_dest[10];
-      ``
+      ```
       it might be that  strcat  overwrites the beginning of the array `arr_src`.
