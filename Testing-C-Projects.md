@@ -1,4 +1,6 @@
-# How to use / apply the tests written in the subfolder `tests_C_projects` of the repo `https://github.com/rciak/42-piscine`
+# How to use / apply the tests 
+
+The tests are contained in the subfolder `tests_C_projects` of the repo `https://github.com/rciak/42-piscine`
 
 * Copy a C Project, e.g. About the C 01 Project to a new folder, say to `~/try`
   The folder structure then being:
