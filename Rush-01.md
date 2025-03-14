@@ -1,5 +1,29 @@
-# The Basic idea
+# Naming and task
 
+Consider four **outer boundaries** like
+```math
+$$
+\begin{matrix}
+  & | & 2 & 2 & 3 & 1 & | &   \\
+— & | & — & — & — & — & | & — \\
+2 & | &   &   &   &   & | & 1 \\
+2 & | &   &   &   &   & | & 3 \\
+1 & | &   &   &   &   & | & 4 \\
+2 & | &   &   &   &   & | & 2 \\
+— & | & — & — & — & — & | & — \\
+  & | & 2 & 3 & 1 & 2 & | &
+\end{matrix}
+$$
+```
+and associate them with looking from `NORTH`, `SOUTH`, `WEST`, `EAST`,
+e.g. `2 2 3 1` is associated with looking from `NORTH`.
+
+We formulate the task for arbitrary outer boundaries (with possible values `1`, `2`, `3`, `4`).
+
+**Task:** Decide if there is some `$4\times4$` **Latin square** such that the given outer boundaries (with respect to the **Skyscraper Game**) are met.
+
+**Example:**
+The above outer boundaries allow a solution:
 ```math
 $$
 \begin{matrix}
@@ -14,6 +38,9 @@ $$
 \end{matrix}
 $$
 ```
+
+
+
 
 # Basic Data Stucture:
 
