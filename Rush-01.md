@@ -20,7 +20,7 @@ e.g. `2 2 3 1` is associated with looking from `NORTH`.
 
 We formulate the task for arbitrary outer boundaries (with possible values `1`, `2`, `3`, `4`).
 
-**Task:** Decide if there is some `$4\times4$` **Latin square** such that the given outer boundaries (with respect to the **Skyscraper Game**) are met.
+**Task:** Decide if there is some `4×4` **Latin square** such that the given outer boundaries (with respect to the **Skyscraper Game**) are met.
 
 **Example:**
 The above outer boundaries allow a solution:
@@ -39,6 +39,27 @@ $$
 $$
 ```
 
+# How we tackled the problem
+
+The task can be split into two subtasks:
+
+1. Find a way to get all of the 576 Latin squares of size `4×4`.
+2. Calculate the outer boundaries for all of them.
+3. Check if one of these outer boundaries matches the given outer boundaries. If yes take take the corresponding Latin square as solution. If no there is no solution.
+
+Subsequently we describe how we solved the first subtask.
+
+## Generating the 576 Latin squares.
+
+576 = 4 * 4! * 3!
+
+
+We
+* generate all of them 
+* Generate all Latin squares from the Basic Matrices by applying suitable permutations on their rows and columns, respectively.
+* We calculate the outer boundary and compare it with the user input.
+* If during this process we have a match, we have found a solution and print it and stop.  
+  Else we have no solution and print `Error` followed by a newline.
 
 
 
