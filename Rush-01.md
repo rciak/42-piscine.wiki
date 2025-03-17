@@ -52,15 +52,17 @@ Subsequently we describe how we solved the first subtask.
 ## The four Basic Latin squares of size `4×4` and their offsprings.
 
 We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latices squares
-$B_1, B_2, B_3, B_4$. More precise this section describes, firstly, the process of how to come from an arbitrary Latin 
-square  of size `4×4` to its associated Basic Latin square, and, secondly, how inverting that process allows to generate 
-all Latin squares of size `4×4` from these four Basic Latin squares.
+$B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
 
-Let subsequently `L` denote an arbitrary `4×4` Latin square. We can transform `L` into a Latin square $\tilde L$ of the form
+* A practical *notation for* the *permutations* that describe the change of the order of a Latin squares columns and (last three) rows,
+* The process of how to come *from an arbitrary Latin square*  of size `4×4` *to its associated Basic Latin square*,
+* How inverting that process allows to *generate all Latin squares of size `4×4` from these four Basic Latin squares*.
+
+Let subsequently $L$ denote an arbitrary `4×4` Latin square. We can transform $L$ into a Latin square $\tilde L$ of the form
 
 ```math
 $$
-L' = 
+\tilde L = 
 \begin{matrix}
   1 & 2 & 3 & 4 \\
   * & * & * & * \\
@@ -71,8 +73,32 @@ $$
 ```
 by changing the order of columns suitably (or doing nothing if the first row of `L` is already `1 2 3 4`)
 
-Example: For the Latin square ... we can achieve this by 
-applying the permutation  
+**Example**: For the Latin square
+
+```math
+$$
+\begin{matrix}
+  3 & 2 & 1 & 4 \\
+  1 & 4 & 3 & 2 \\
+  4 & 3 & 2 & 1 \\
+  2 & 1 & 4 & 3
+\end{matrix}
+$$
+```
+
+
+... we can achieve this by 
+applying the permutation "```3214```" to its column, i. e.
+
+$$
+\begin{matrix}
+  1 & \leftarrow & 3 \\
+  2 & \leftarrow & 2 \\
+  3 & \leftarrow & 1 \\
+  4 & \leftarrow & 4 
+\end{matrix}
+$$
+ 
 ...
 to its columns
 (swapping column 1 and 3).
