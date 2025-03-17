@@ -58,6 +58,14 @@ $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their res
 * The process of how to come *from an arbitrary Latin square*  of size `4×4` *to its associated Basic Latin square*,
 * How inverting that process allows to *generate all Latin squares of size `4×4` from these four Basic Latin squares*.
 
+### A practical notion for permutations
+
+Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the order of the columns of a `4×4` Latin square (or any other  `4×4` matrix actually) is being changed. Of the various ways of notations we have finally found one that suited our needs well:
+List first the index of the column that should end up as new column 1, then the index aof the column that
+
+Same for rows instead of columns.
+
+
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. We can transform $L$ into a Latin square $\tilde L$ of the form
 
 ```math
