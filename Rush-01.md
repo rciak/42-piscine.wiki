@@ -49,23 +49,26 @@ The task can be split into two subtasks:
 
 Subsequently we describe how we solved the first subtask.
 
+## The four Basic Latin squares of size `4×4` and their offsprings.
 
-## How the four Basic Latin squares of size 
-4XXX4
-were found, from which all 576 Latin squares of size 
-4XXX4 can be generated.
+We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latices squares
+$B_1, B_2, B_3, B_4$. More precise this section describes, firstly, the process of how to come from an arbitrary Latin 
+square  of size `4×4` to its associated Basic Latin square, and, secondly, how inverting that process allows to generate 
+all Latin squares of size `4×4` from these four Basic Latin squares.
 
+Let subsequently `L` denote an arbitrary `4×4` Latin square. We can transform `L` into a Latin square $\tilde L$ of the form
 
-Let subsequently `L` denote an arbitrary 
-4XXX4
-Latin square.
-
-We can transform `L` into a Latin square `L'` of the form
-
-M  = 1 2 3 4
-     * * * *
-     * * * *
-     * * * *
+```math
+$$
+L' = 
+\begin{matrix}
+  1 & 2 & 3 & 4 \\
+  * & * & * & * \\
+  * & * & * & * \\
+  * & * & * & *
+\end{matrix}
+$$
+```
 by changing the order of columns suitably (or doing nothing if the first row of `L` is already `1 2 3 4`)
 
 Example: For the Latin square ... we can achieve this by 
