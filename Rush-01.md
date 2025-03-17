@@ -49,6 +49,98 @@ The task can be split into two subtasks:
 
 Subsequently we describe how we solved the first subtask.
 
+
+## How the four Basic Latin squares of size 
+4XXX4
+were found, from which all 576 Latin squares of size 
+4XXX4 can be generated.
+
+
+Let subsequently `L` denote an arbitrary 
+4XXX4
+Latin square.
+
+We can transform `L` into a Latin square `L'` of the form
+
+M  = 1 2 3 4
+     * * * *
+     * * * *
+     * * * *
+by changing the order of columns suitably (or doing nothing if the first row of `L` is already `1 2 3 4`)
+
+Example: For the Latin square ... we can achieve this by 
+applying the permutation  
+...
+to its columns
+(swapping column 1 and 3).
+
+
+Next we can transform `M` into a Latin square `N` of the form
+
+N   = 1 2 3 4
+      2 * * *
+      3 * * *
+      4 * * *
+by changing the order of the last three rows suitably (or doing nothing if the first column of `C` is already
+```
+1
+2
+3
+4
+```
+
+Example: For the Latin square ... we can achieve this by 
+applying the permutation  
+...
+to its rows:
+
+
+With Sudoko like reasoning one finds that there are exactly 4 Latin squares of size 
+4XXX4
+that have the form `N`, namely
+
+=: B_1, ...
+
+
+**Summary**: 
+Every
+4XXX4
+Latin square `L` can be transformed into one of the Latin squares 
+B_1, ...
+by first applying a permutation `p_c` to its four columns, and then applying a permutation `p_r` to its *last three* rows.
+
+*Remark*: Note therein that there is exactly one column permutation `p_c`, that transforms `L` to the form `M` and exactly one row permutation that transforms `M` to the form `N`.
+
+
+### A mathematical note
+
+This subsection is not necessary for understanding the stuff explained in the next section. For readers that are familiar with the mathematical concepts of *Cartesian Products of Sets* and *Bijections* it might though be elucidating to read it, e.g. because it explains why there are exactly 576 Latin squares of size 
+4XXX4.  
+
+**Mathematical Note**:
+Let `$mathcal{L}_4$` be the set of all 
+4XXX4
+Latin squares.
+//Set of basic matrices//
+//Set P_4 of permutation  
+// ++ P_3
+
+The mapping given by
+   L mapsto (p_c, p_r, N)
+is a bijection 
+between  
+...
+and 
+...Cartesian Product
+
+
+In particular there are 4! * 3! * 4 = 576 Latin squares of size
+4XXX4.  
+
+
+## Doing the steps in the inverse way 
+
+
 ## Generating the 576 Latin squares.
 
 576 = 4 * 4! * 3!
