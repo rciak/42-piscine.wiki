@@ -41,17 +41,17 @@ $$
 
 # How we tackled the problem
 
-The task can be split into two subtasks:
+The task can be split into three subtasks:
 
 1. Find a way to get all of the 576 Latin squares of size `4×4`.
 2. Calculate the outer boundaries for all of them.
 3. Check if one of these outer boundaries matches the given outer boundaries. If yes take take the corresponding Latin square as solution. If no there is no solution.
 
-Subsequently we describe how we solved the first subtask.
+While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next subsection.
 
 ## The four Basic Latin squares of size `4×4` and their offsprings.
 
-We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latices squares
+We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latin squares
 $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
 
 * A practical *notation for* the *permutations* that describe the change of the order of a Latin squares columns and (last three) rows,
@@ -61,9 +61,44 @@ $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their res
 ### A practical notion for permutations
 
 Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the order of the columns of a `4×4` Latin square (or any other  `4×4` matrix actually) is being changed. Of the various ways of notations we have finally found one that suited our needs well:
-List first the index of the column that should end up as new column 1, then the index aof the column that
+* List first the index of the column that should end up as new column 1, 
+* then the index of the column that should end up as new column 2,
+* afterwards the index of the column that should end up as new column 3, and
+* finally the index of the column that should end up as new column 4.
 
 Same for rows instead of columns.
+
+**Examples:**
+**Example**: For the Latin square
+
+```math
+$$
+\begin{matrix}
+  3 & 2 & 1 & 4 \\
+  1 & 4 & 3 & 2 \\
+  4 & 3 & 2 & 1 \\
+  2 & 1 & 4 & 3
+\end{matrix}
+$$
+```
+
+
+... we can achieve this by 
+applying the permutation "```3214```" to its column, i. e.
+
+$$
+\begin{matrix}
+  1 & \leftarrow & 3 \\
+  2 & \leftarrow & 2 \\
+  3 & \leftarrow & 1 \\
+  4 & \leftarrow & 4 
+\end{matrix}
+$$
+ 
+...
+to its columns
+(swapping column 1 and 3).
+
 
 
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. We can transform $L$ into a Latin square $\tilde L$ of the form
