@@ -55,7 +55,7 @@ We shall see that all 576 Latin squares of size `4×4` can be regarded as variat
 $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
 
 * A practical *notation for* the *permutations* that describe the change of the order of a Latin squares columns and (last three) rows,
-* The process of how to come *from an arbitrary Latin square*  of size `4×4` *to its associated Basic Latin square*,
+* The process of how to come **Example**:*from an arbitrary Latin square*  of size `4×4` *to its associated Basic Latin square*,
 * How inverting that process allows to *generate all Latin squares of size `4×4` from these four Basic Latin squares*.
 
 ### A practical notion for permutations
@@ -69,10 +69,10 @@ Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the 
 Same for rows instead of columns.
 
 **Examples:**
-**Example**: For the Latin square
-
+Applying the permutation `1 2 3 4` to the columns of the Latin square
 ```math
 $$
+L = 
 \begin{matrix}
   3 & 2 & 1 & 4 \\
   1 & 4 & 3 & 2 \\
@@ -81,6 +81,17 @@ $$
 \end{matrix}
 $$
 ```
+does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$. Applying the permutation `2 3 4 1` to the columns of $L$  would yield the Latin square
+```math
+$$
+\begin{matrix}
+  2 & 1 & 4 & 3 \\
+  4 & 3 & 2 & 1 \\
+  3 & 2 & 1 & 4 \\
+  1 & 4 & 3 & 2
+\end{matrix}
+$$
+``` 
 
 
 ... we can achieve this by 
