@@ -72,23 +72,23 @@ Same for rows instead of columns.
 Applying the permutation `1 2 3 4` to the columns of the Latin square
 ```math
 $$
-L = 
 \begin{matrix}
-  3 & 2 & 1 & 4 \\
-  1 & 4 & 3 & 2 \\
-  4 & 3 & 2 & 1 \\
-  2 & 1 & 4 & 3
+ & 3 & 2 & 1 & 4 \\
+ & 1 & 4 & 3 & 2 \\
+ & 4 & 3 & 2 & 1 \\
+ & 2 & 1 & 4 & 3
 \end{matrix}
+=:  L
 $$
 ```
 does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$. Applying the permutation `2 3 4 1` to the columns of $L$  would yield the Latin square
 ```math
 $$
 \begin{matrix}
-  2 & 1 & 4 & 3 \\
-  4 & 3 & 2 & 1 \\
-  3 & 2 & 1 & 4 \\
-  1 & 4 & 3 & 2
+  & 2 & 1 & 4 & 3 \\
+  & 4 & 3 & 2 & 1 \\
+  & 3 & 2 & 1 & 4 \\
+  & 1 & 4 & 3 & 2
 \end{matrix}
 $$
 ``` 
