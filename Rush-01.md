@@ -1,3 +1,5 @@
+**Preliminary remark:** It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the alignment of the matrix environment looks wrong for the first entry.
+
 # Naming and task
 
 Consider four **outer boundaries** like
@@ -72,74 +74,54 @@ Same for rows instead of columns.
 Applying the permutation `1 2 3 4` to the columns of the Latin square
 ```math
 $$
-\begin{matrix}
- & 3 & 2 & 1 & 4 \\
- & 1 & 4 & 3 & 2 \\
- & 4 & 3 & 2 & 1 \\
- & 2 & 1 & 4 & 3
-\end{matrix}
+\begin{bmatrix}
+  3 & 2 & 1 & 4 \\
+  1 & 4 & 3 & 2 \\
+  4 & 3 & 2 & 1 \\
+  2 & 1 & 4 & 3
+\end{bmatrix}
 =:  L
 $$
 ```
-does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$. Applying the permutation `2 3 4 1` to the columns of $L$  would yield the Latin square
+does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$. Applying the permutation `2 3 4 1` to the columns of $L$ would yield the Latin square
 ```math
 $$
-\begin{matrix}
-  & 2 & 1 & 4 & 3 \\
-  & 4 & 3 & 2 & 1 \\
-  & 3 & 2 & 1 & 4 \\
-  & 1 & 4 & 3 & 2
-\end{matrix}
+\begin{bmatrix}
+  2 & 1 & 4 & 3 \\
+  4 & 3 & 2 & 1 \\
+  3 & 2 & 1 & 4 \\
+  1 & 4 & 3 & 2
+\end{bmatrix}
+
 $$
 ``` 
 
 Applying the permutation `1 4 2 3` to the *rows* of $L$ would yield the Latin square
 ```math
 $$
-\begin{matrix}
- & 3 & 2 & 1 & 4 \\
- & 2 & 1 & 4 & 3 \\
- & 1 & 4 & 3 & 2 \\
- & 4 & 3 & 2 & 1
-\end{matrix}
+\begin{bmatrix}
+  3 & 2 & 1 & 4 \\
+  2 & 1 & 4 & 3 \\
+  1 & 4 & 3 & 2 \\
+  4 & 3 & 2 & 1
+\end{bmatrix}
+
 $$
 ```
 
-### From an arbitrary Latin square* to its associated Basic Latin square
-
-
-of size `4×4` *
-
-
-... we can achieve this by 
-applying the permutation "```3214```" to its column, i. e.
-
-$$
-\begin{matrix}
-  1 & \leftarrow & 3 \\
-  2 & \leftarrow & 2 \\
-  3 & \leftarrow & 1 \\
-  4 & \leftarrow & 4 
-\end{matrix}
-$$
- 
-...
-to its columns
-(swapping column 1 and 3).
-
-
+### From an arbitrary Latin square to its associated Basic Latin square
 
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. We can transform $L$ into a Latin square $\tilde L$ of the form
 
 ```math
 $$
 \tilde L = 
-\begin{matrix}
+\begin{bmatrix}
   1 & 2 & 3 & 4 \\
   * & * & * & * \\
   * & * & * & * \\
   * & * & * & *
-\end{matrix}
+\end{bmatrix}
 $$
 ```
 by changing the order of columns suitably (or doing nothing if the first row of `L` is already `1 2 3 4`)
@@ -156,9 +138,7 @@ $$
 \end{matrix}
 $$
 ```
-
-
-... we can achieve this by 
+we can achieve this by 
 applying the permutation "```3214```" to its column, i. e.
 
 $$
