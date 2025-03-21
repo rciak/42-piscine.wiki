@@ -1,6 +1,7 @@
 # Preliminary remarks
 
-* Text blocks that are introduced with "**Mathematical note:**" can be skipped. Reading them 
+* Text blocks / text parts that are introduced with "**Mathematical note:**" can be skipped. 
+  Reading them 
   might be elucidating though, if mathematical notions like a bijective mappings are known. 
 
 * It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the 
@@ -120,11 +121,10 @@ $$
 and
 > ... applying the permutation $p$ to the rows of ...
 
-we also speak of $p$ in a more sloppy but practical way as a **row permutation** and **column permutation**, respectively.
+we also speak of $p$ more shortly as a **row permutation** and **column permutation**, respectively.
 
 > [!NOTE] 
-> Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\{1, 2, 3, 4\} \to \{1, 2, 3, 4\}$, and the second time as a *row permutation* in the sense of a bijective mapping
-on the set of all Latin squares.
+> **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\{1, 2, 3, 4\} \to \{1, 2, 3, 4\}$, and another time as a *row permutation* in the sense of a bijective mapping on the set of all Latin squares of size `4×4`.
 
 ### From an arbitrary Latin square to its associated Basic Latin square
 
