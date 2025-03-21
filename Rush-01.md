@@ -1,4 +1,10 @@
-**Preliminary remark:** It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the alignment of the matrix environment looks wrong for the first entry.
+# Preliminary remarks
+
+* Text blocks that are introduced with "**Mathematical note:**" can be skipped. Reading them 
+  might be elucidating though, if mathematical notions like a bijective mappings are known. 
+
+* It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the 
+  alignment of the matrix environment looks wrong for the first entry.
 
 # Naming and task
 
@@ -71,7 +77,7 @@ Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the 
 Same for rows instead of columns.
 
 **Examples:**
-Applying the permutation `1 2 3 4` to the columns of the Latin square
+Applying the permutation `1 2 3 4` to the *columns* of the Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -83,7 +89,7 @@ $$
 =:  L
 $$
 ```
-does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$. Applying the permutation `2 3 4 1` to the columns of $L$ would yield the Latin square
+does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$ . Applying the permutation `2 3 4 1` to the *columns* of $L$ would yield the Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -92,7 +98,6 @@ $$
   3 & 2 & 1 & 4 \\
   1 & 4 & 3 & 2
 \end{bmatrix}
-
 $$
 ``` 
 
@@ -105,9 +110,21 @@ $$
   1 & 4 & 3 & 2 \\
   4 & 3 & 2 & 1
 \end{bmatrix}
-
 $$
-```
+```  
+<br>
+
+**Convention:** Instead of saying the very correct, but lengthy
+> ... applying the permutation $p$ to the columns of ...
+
+and
+> ... applying the permutation $p$ to the rows of ...
+
+we also speak of $p$ in a more sloppy but practical way as a **row permutation** and **column permutation**, respectively.
+
+> [!NOTE] 
+> Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\{1, 2, 3, 4\} \to \{1, 2, 3, 4\}$, and the second time as a *row permutation* in the sense of a bijective mapping
+on the set of all Latin squares.
 
 ### From an arbitrary Latin square to its associated Basic Latin square
 
