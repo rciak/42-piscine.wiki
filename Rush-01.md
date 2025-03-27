@@ -121,16 +121,16 @@ $$
 and
 > ... applying the permutation $p$ to the rows of ...
 
-we also speak of $p$ more shortly as a **row permutation** and **column permutation**, respectively.
+we also speak of $p$ more shortly as a **column permutation** and a **row permutation**, respectively.
 
 > [!NOTE] 
-> **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *row permutation* in the sense of a bijective mapping on the set of all Latin squares of size `4×4`.
+> **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
 
 ### From an arbitrary Latin square to its associated Basic Latin square
 
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. 
 
-* We can transform $L$ into a Latin square $\tilde L$ of the form
+**Sorting columns**: We can transform $L$ into a Latin square $\tilde L$ of the form
 
 ```math
 $$
@@ -151,26 +151,26 @@ by changing the order of columns suitably (or doing nothing if the first row of 
 $$
 \begin{bmatrix}
   3 & 2 & 1 & 4 \\
-  1 & 4 & 3 & 2 \\
+  2 & 1 & 4 & 3 \\
   4 & 3 & 2 & 1 \\
-  2 & 1 & 4 & 3
+  1 & 4 & 3 & 2
 \end{bmatrix}
 $$
 ```
 we can achieve this by
-applying the column permutation `3214`, i.e. by swapping its first and third column, resulting in the Latin square
+applying the column permutation `3 2 1 4`, i.e. by swapping its first and third column, resulting in the Latin square
 ```math
 $$
 \begin{bmatrix}
   1 & 2 & 3 & 4 \\
-  3 & 4 & 1 & 2 \\
+  4 & 1 & 2 & 3 \\
   2 & 3 & 4 & 1 \\
-  4 & 1 & 2 & 3
+  3 & 4 & 1 & 2 
 \end{bmatrix}
 $$
 ```
 
-* Next we can transform $\tilde L$ into a Latin square $B$ of the form
+**Sorting rows**: Next we can transform $\tilde L$ into a Latin square $B$ of the form
 ```math
 $$
 B =
@@ -183,22 +183,22 @@ B =
 $$
 ```
 
-by changing the order of the last three rows suitably (or doing nothing if the first column of `C` has already the required ordering).
+by changing the order of the last three rows suitably (or doing nothing if the first column of $\tilde L$ has already the required ordering).
 
 **Example**: For the Latin square 
 ```math
 $$
 \begin{bmatrix}
   1 & 2 & 3 & 4 \\
-  3 & 4 & 1 & 2 \\
+  4 & 1 & 2 & 3 \\
   2 & 3 & 4 & 1 \\
-  4 & 1 & 2 & 3
+  3 & 4 & 1 & 2 
 \end{bmatrix}
 $$
 ```
 
 we can achieve this by 
-applying the row permutation  "``````", resulting in the Latin square
+applying the row permutation `1 3 4 2`, resulting in the Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -209,6 +209,27 @@ $$
 \end{bmatrix}
 $$
 ```
+
+The `4×4` Latin squares that look like $B$ play a crucial role in our algorithm and get therefore a name.
+
+**Definition**:
+Every `4×4` Latin square of the form 
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & * & * \\
+  3 & * & * & * \\
+  4 & * & * & *
+\end{bmatrix}
+$$
+is called ***Basic Latin square*** (of size `4×4`).
+
+**Theorem**:
+There are exactly for basic Latin squares:
+
+
+
 
 
 With Sudoko like reasoning one finds that there are exactly 4 Latin squares of size 
