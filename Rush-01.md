@@ -223,6 +223,8 @@ $$
   4 & * & * & *
 \end{bmatrix}
 $$
+```
+
 is called ***Basic Latin square*** (of size `4×4`).
 
 **Theorem**:
