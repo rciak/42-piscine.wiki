@@ -128,7 +128,9 @@ we also speak of $p$ more shortly as a **row permutation** and **column permutat
 
 ### From an arbitrary Latin square to its associated Basic Latin square
 
-Let subsequently $L$ denote an arbitrary `4×4` Latin square. We can transform $L$ into a Latin square $\tilde L$ of the form
+Let subsequently $L$ denote an arbitrary `4×4` Latin square. 
+
+* We can transform $L$ into a Latin square $\tilde L$ of the form
 
 ```math
 $$
@@ -147,37 +149,39 @@ by changing the order of columns suitably (or doing nothing if the first row of 
 
 ```math
 $$
-\begin{matrix}
+\begin{bmatrix}
   3 & 2 & 1 & 4 \\
   1 & 4 & 3 & 2 \\
   4 & 3 & 2 & 1 \\
   2 & 1 & 4 & 3
-\end{matrix}
+\end{bmatrix}
 $$
 ```
-we can achieve this by 
-applying the permutation "```3214```" to its column, i. e.
-
+we can achieve this by
+applying the column permutation `3214`, i.e. by swapping its first and third column, resulting in the Latin square
+```math
 $$
-\begin{matrix}
-  1 & \leftarrow & 3 \\
-  2 & \leftarrow & 2 \\
-  3 & \leftarrow & 1 \\
-  4 & \leftarrow & 4 
-\end{matrix}
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  3 & 4 & 1 & 2 \\
+  2 & 3 & 4 & 1 \\
+  4 & 1 & 2 & 3
+\end{bmatrix}
 $$
- 
-...
-to its columns
-(swapping column 1 and 3).
+```
 
+* Next we can transform $\tilde L$ into a Latin square `B` of the form
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & * & * \\
+  3 & * & * & * \\
+  4 & * & * & *
+\end{bmatrix}
+$$
+```
 
-Next we can transform `M` into a Latin square `N` of the form
-
-N   = 1 2 3 4
-      2 * * *
-      3 * * *
-      4 * * *
 by changing the order of the last three rows suitably (or doing nothing if the first column of `C` is already
 ```
 1
@@ -186,8 +190,20 @@ by changing the order of the last three rows suitably (or doing nothing if the f
 4
 ```
 
-Example: For the Latin square ... we can achieve this by 
-applying the permutation  
+**Example**: For the Latin square 
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  3 & 4 & 1 & 2 \\
+  2 & 3 & 4 & 1 \\
+  4 & 1 & 2 & 3
+\end{bmatrix}
+$$
+```
+
+we can achieve this by 
+applying the row permutation  "```13```", resulting in the Latin square
 ...
 to its rows:
 
