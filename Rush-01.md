@@ -56,9 +56,9 @@ The task can be split into three subtasks:
 2. Calculate the outer boundaries for all of them.
 3. Check if one of these outer boundaries matches the given outer boundaries. If yes take take the corresponding Latin square as solution. If no there is no solution.
 
-While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next subsection.
+While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next Subsection.
 
-## The four Basic Latin squares of size `4×4` and their offsprings.
+# The four Basic Latin squares of size `4×4` and their offsprings.
 
 We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latin squares
 $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
@@ -67,7 +67,7 @@ $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their res
 * The process of how to come *from an arbitrary Latin square* of size `4×4` *to its associated Basic Latin square*,
 * How inverting that process allows to *generate all Latin squares of size `4×4` from these four Basic Latin squares*.
 
-### A practical notion for permutations
+## A practical notion for permutations
 
 Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the order of the columns of a `4×4` Latin square (or any other  `4×4` matrix actually) is being changed. Of the various ways of notations we have finally found one that suited our needs well:
 * List first the index of the column that should end up as new column 1, 
@@ -78,7 +78,7 @@ Permutations of four indexes, say $1, 2, 3, 4$, can be used to describe how the 
 Same for rows instead of columns.
 
 **Examples:**
-Applying the permutation `1 2 3 4` to the *columns* of the Latin square
+Applying the permutation `1 2 3 4` to either the *columns* or the *rows* of the Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -90,7 +90,7 @@ $$
 =:  L
 $$
 ```
-does not change the Latin square, whereas applying the permutation `1 3 2 4` would swap the second and the third columns of $L$ . Applying the permutation `2 3 4 1` to the *columns* of $L$ would yield the Latin square
+does not change the Latin square. Applying the permutation `1 3 2 4` to the *columns* of $L$ would swap its second and third column. Applying the permutation `2 3 4 1` to the *columns* of $L$ would yield the Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -124,7 +124,7 @@ and
 we also speak of $p$ more shortly as a **row permutation** and **column permutation**, respectively.
 
 > [!NOTE] 
-> **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\{1, 2, 3, 4\} \to \{1, 2, 3, 4\}$, and another time as a *row permutation* in the sense of a bijective mapping on the set of all Latin squares of size `4×4`.
+> **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *row permutation* in the sense of a bijective mapping on the set of all Latin squares of size `4×4`.
 
 ### From an arbitrary Latin square to its associated Basic Latin square
 
