@@ -170,9 +170,10 @@ $$
 $$
 ```
 
-* Next we can transform $\tilde L$ into a Latin square `B` of the form
+* Next we can transform $\tilde L$ into a Latin square $B$ of the form
 ```math
 $$
+B =
 \begin{bmatrix}
   1 & 2 & 3 & 4 \\
   2 & * & * & * \\
@@ -182,13 +183,7 @@ $$
 $$
 ```
 
-by changing the order of the last three rows suitably (or doing nothing if the first column of `C` is already
-```
-1
-2
-3
-4
-```
+by changing the order of the last three rows suitably (or doing nothing if the first column of `C` has already the required ordering).
 
 **Example**: For the Latin square 
 ```math
@@ -203,9 +198,17 @@ $$
 ```
 
 we can achieve this by 
-applying the row permutation  "```13```", resulting in the Latin square
-...
-to its rows:
+applying the row permutation  "``````", resulting in the Latin square
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 3 & 4 & 1 \\
+  3 & 4 & 1 & 2 \\
+  4 & 1 & 2 & 3
+\end{bmatrix}
+$$
+```
 
 
 With Sudoko like reasoning one finds that there are exactly 4 Latin squares of size 
