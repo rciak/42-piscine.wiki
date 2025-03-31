@@ -354,7 +354,9 @@ $$
 ```
 
 > [!NOTE] 
-> **Mathematical note:** One can prove that the above procedure does not produce duplicates. Taking into account that for a particular
+> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it is also efficient by producing every Latin square only once:
+Let 
+Taking into account that for a particular
 Latin square $L$ (of size `4×4`) there is exact one column permutation followed by exactly one row permutation (of the last three rows) that transforms $L$ into a Basic Latin square (of size `4×4`) one can show 
 
 
