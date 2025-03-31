@@ -288,7 +288,6 @@ $$
   3 & * & 4 & * \\
   4 & * & * & *
 \end{bmatrix}
-$$
 \text{ or }
 \begin{bmatrix}
   1 & 2 & 3 & 4 \\
@@ -298,7 +297,7 @@ $$
 \end{bmatrix}
 $$
 ```
-In the first case continuing the Sudoku like reasoning leads to the conclusion that $B = B_3$. In the second case we ask where the entry `2` can be placed in the third and forth row and find that there are only two possibilities: Either $B$ is of the form
+In the first case continuing the Sudoku like reasoning let us find $B = B_3$. In the second case we ask where the entry `2` can be placed in the third and forth row and find that there are only two possibilities: Either $B$ is of the form
 ```math
 $$
 \begin{bmatrix}
@@ -316,7 +315,22 @@ $$
 \end{bmatrix}.
 $$
 ```
-Continuing the Sudoku like reasoning we found that $B$ must equal $B_1, B_2$ or $B_4$. QED.
+Continuing the Sudoku like reasoning we find that $B$ must equal $B_1, B_2$ or $B_4$. QED.
+
+### Generate all Latin squares of size 4×4 from the Basic Latin squares
+
+The previous subsection shows that any Latin square $L$ (of size `4×4`) transforms into one of the Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$ when ordering first their columns and afterwards their last three rows. 
+Graphically expressed:
+
+```math
+$$
+L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B \in \{B_1, B_2, B_3, B_4\},
+$$
+```
+where $c$ is a column permutation and $r$ is a row permutation of the last three rows. The inverted process
+
+
+
 
 **Summary**: 
 Every
