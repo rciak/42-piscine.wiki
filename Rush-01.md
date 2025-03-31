@@ -264,7 +264,6 @@ $$
 ```
 
 *Sketch of proof*:
-
 $B_1, B_2, B_3$ and $B_4$ are obviously Basic Latin squares (of size `4×4`).
 To the contrary consider now an arbitrary Basic Latin square (of size `4×4`).
 ```math
@@ -277,10 +276,10 @@ $$
 \end{bmatrix} =: B
 $$
 ```
-
- We need to show that $B$ equals to one of the Latin squares
+We need to show that $B$ equals to one of the Latin squares
 $B_1, B_2, B_3, B_4$.
 
+Since the last column and the last row of $B$ already contains a $4$ the remaining 
 
 
 With Sudoko like reasoning one finds that there are exactly 4 Latin squares of size 
