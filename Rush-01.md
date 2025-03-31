@@ -354,10 +354,32 @@ $$
 ```
 
 > [!NOTE] 
-> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it is also efficient by producing every Latin square only once:
-Let 
+> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it is also producing every Latin square only once:
+Let $\mathcal{L}_4$ be the set of all 
+Latin squares (of size `4×4`), $\mathcal{B} = \{B_1, B_2, B_3, B_4\}$. Further let $\mathcal{P}_4$ denote the set of Column permutation
+
+
 Taking into account that for a particular
 Latin square $L$ (of size `4×4`) there is exact one column permutation followed by exactly one row permutation (of the last three rows) that transforms $L$ into a Basic Latin square (of size `4×4`) one can show 
+
+Let `$mathcal{L}_4$` be the set of all 
+4XXX4
+Latin squares.
+//Set of basic matrices//
+//Set P_4 of permutation  
+// ++ P_3
+
+The mapping given by
+   L mapsto (p_c, p_r, N)
+is a bijection 
+between  
+...
+and 
+...Cartesian Product
+
+
+In particular there are 4! * 3! * 4 = 576 Latin squares of size
+4XXX4.  
 
 
 Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
