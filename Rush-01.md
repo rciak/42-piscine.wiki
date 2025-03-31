@@ -323,7 +323,7 @@ The previous subsection shows that any Latin square $L$ (of size `4×4`) transfo
 Graphically expressed:
 ```math
 $$
-L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B \in \{B_1, B_2, B_3, B_4\},
+L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,
 $$
 ```
 where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
@@ -336,12 +336,22 @@ $$
 where
 * $\overline{r}$ is the row permutation invers to $r$, i.e. $\overline{r}$ is changing rows such that the effect of $r$ is undone,
 * $\overline{c}$ is the column permutation invers to $c$, i.e. $\overline{c}$ is changing columns such that the effect of $c$ is undone.
-Differently expressed: We can generate $L$ by modifying
+
+In essence the inverse process states: The arbitrary Latin square can be generated
+from its associated Basic Latin square, being one of the Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
   
-
-\overset{\overline{r}}$
-
-
+Thus a solution for the first subtask of generating all 576 Latin squares (of size `4×4`) is found:
+```math
+$$
+\begin{align*}
+  &\text{For each Basic Matrix } B \text{ (of the four ones) do:}\\
+  &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
+  &\qquad\text{      For each column permutation } \gamma \text{(all 4! = 24) do:}\\
+  &\quad\qquad\text{         Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
+  &\quad\qquad\text{         Permute the columns of } \tilde L \text{according to } \gamma, \text{ calling the result } L.\\
+\end{align*}
+$$
+```
 **Summary**: 
 Every
 4XXX4
