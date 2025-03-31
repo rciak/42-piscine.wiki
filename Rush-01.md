@@ -321,15 +321,25 @@ Continuing the Sudoku like reasoning we find that $B$ must equal $B_1, B_2$ or $
 
 The previous subsection shows that any Latin square $L$ (of size `4×4`) transforms into one of the Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$ when ordering first their columns and afterwards their last three rows. 
 Graphically expressed:
-
 ```math
 $$
 L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B \in \{B_1, B_2, B_3, B_4\},
 $$
 ```
-where $c$ is a column permutation and $r$ is a row permutation of the last three rows. The inverted process
+where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
+one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. The inverted process is
+```math
+$$
+L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,
+$$
+```
+where
+* $\overline{r}$ is the row permutation invers to $r$, i.e. $\overline{r}$ is changing rows such that the effect of $r$ is undone,
+* $\overline{c}$ is the column permutation invers to $c$, i.e. $\overline{c}$ is changing columns such that the effect of $c$ is undone.
+Differently expressed: We can generate $L$ by modifying
+  
 
-
+\overset{\overline{r}}$
 
 
 **Summary**: 
