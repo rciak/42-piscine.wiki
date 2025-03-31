@@ -228,9 +228,58 @@ $$
 is called ***Basic Latin square*** (of size `4×4`).
 
 **Theorem**:
-There are exactly for basic Latin squares:
+There are exactly four basic Latin squares, namely
 
+```math
+$$
+B_1 :=
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 1 & 4 & 3 \\
+  3 & 4 & 1 & 2 \\
+  4 & 3 & 2 & 1
+\end{bmatrix}, \quad
+B_2 :=
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 1 & 4 & 3 \\
+  3 & 4 & 2 & 1 \\
+  4 & 3 & 1 & 2
+\end{bmatrix}, \quad
+B_3 :=
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 4 & 1 & 3 \\
+  3 & 1 & 4 & 2 \\
+  4 & 3 & 2 & 1
+\end{bmatrix}, \text{ and } \quad
+B_4 :=
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 3 & 4 & 1 \\
+  3 & 4 & 1 & 2 \\
+  4 & 1 & 2 & 3
+\end{bmatrix} .
+$$
+```
 
+*Sketch of proof*:
+
+$B_1, B_2, B_3$ and $B_4$ are obviously Basic Latin squares (of size `4×4`).
+To the contrary consider now an arbitrary Basic Latin square (of size `4×4`).
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & * & * \\
+  3 & * & * & * \\
+  4 & * & * & *
+\end{bmatrix} =: B
+$$
+```
+
+ We need to show that $B$ equals to one of the Latin squares
+$B_1, B_2, B_3, B_4$.
 
 
 
