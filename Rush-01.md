@@ -263,9 +263,9 @@ B_4 :=
 $$
 ```
 
-*Sketch of proof*:
+*Sketch of proof:*
 $B_1, B_2, B_3$ and $B_4$ are obviously Basic Latin squares (of size `4×4`).
-To the contrary consider now an arbitrary Basic Latin square (of size `4×4`).
+To the contrary consider now an arbitrary Basic Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -276,18 +276,47 @@ $$
 \end{bmatrix} =: B
 $$
 ```
+ (of size `4×4`).
 We need to show that $B$ equals to one of the Latin squares
 $B_1, B_2, B_3, B_4$.
-
-Since the last column and the last row of $B$ already contains a $4$ the remaining 
-
-
-With Sudoko like reasoning one finds that there are exactly 4 Latin squares of size 
-4XXX4
-that have the form `N`, namely
-
-=: B_1, ...
-
+Somewhere in the second and third row of $B$ there must be a `4`. By Sudoku like reasoning we conclude that $B$ must be either of the form
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & 4 & * & * \\
+  3 & * & 4 & * \\
+  4 & * & * & *
+\end{bmatrix}
+$$
+\text{ or }
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & 4 & * \\
+  3 & 4 & * & * \\
+  4 & * & * & *
+\end{bmatrix}
+$$
+```
+In the first case continuing the Sudoku like reasoning leads to the conclusion that $B = B_3$. In the second case we ask where the entry `2` can be placed in the third and forth row and find that there are only two possibilities: Either $B$ is of the form
+```math
+$$
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & 4 & * \\
+  3 & 4 & 2 & * \\
+  4 & * & * & 2
+\end{bmatrix}
+\text { or }
+\begin{bmatrix}
+  1 & 2 & 3 & 4 \\
+  2 & * & 4 & * \\
+  3 & 4 & * & 2 \\
+  4 & * & 2 & *
+\end{bmatrix}.
+$$
+```
+Continuing the Sudoku like reasoning we found that $B$ must equal $B_1, B_2$ or $B_4$. QED.
 
 **Summary**: 
 Every
