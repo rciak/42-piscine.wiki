@@ -352,6 +352,16 @@ $$
 \end{align*}
 $$
 ```
+
+> [!NOTE] 
+> **Mathematical note:** One can prove that the above procedure does not produce duplicates. Taking into account that for a particular
+Latin square $L$ (of size `4×4`) there is exact one column permutation followed by exactly one row permutation (of the last three rows) that transforms $L$ into a Basic Latin square (of size `4×4`) one can show 
+
+
+Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
+
+
+
 **Summary**: 
 Every
 4XXX4
