@@ -2,7 +2,7 @@
 
 * Text blocks / text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
-  might be elucidating though, if mathematical notions like a bijective mappings are known. 
+  might be elucidating though, if mathematical notions like *bijective mapping* or *Cartesian Product* are known. 
 
 * It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the 
   alignment of the matrix environment looks wrong for the first entry.
@@ -346,17 +346,25 @@ $$
 \begin{align*}
   &\text{For each Basic Matrix } B \text{ (of the four ones) do:}\\
   &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
-  &\qquad\text{      For each column permutation } \gamma \text{(all 4! = 24) do:}\\
-  &\quad\qquad\text{         Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
+  &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
+  &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
   &\quad\qquad\text{         Permute the columns of } \tilde L \text{according to } \gamma, \text{ calling the result } L.\\
 \end{align*}
 $$
 ```
 
 > [!NOTE] 
-> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it is also producing every Latin square only once:
-Let $\mathcal{L}_4$ be the set of all 
-Latin squares (of size `4×4`), $\mathcal{B} = \{B_1, B_2, B_3, B_4\}$. Further let $\mathcal{P}_4$ denote the set of Column permutation
+> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it  is also producing every Latin square only once, avoiding producing duplicates:  
+>   
+> Let $\mathcal{L}_4$ be the set of all 
+> Latin squares (of size `4×4`) and $\mathcal{B} = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathfrak{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ (acting on the columns of `4×4` matrices) and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$ (acting on the last three rows of `4×4` matrices), respectively.  
+>   
+> The mapping given by  
+> $$\quad (B, p_r, p_c) \mapsto p_c\big(p_r(B)\big) = \text{``The Latin square that is obtained from }$$ 
+> $$
+      B \text{ by changing the order of its rows and columns according to the permutations} p_r \text{ and } p_c \text{''} 
+$$
+
 
 
 Taking into account that for a particular
