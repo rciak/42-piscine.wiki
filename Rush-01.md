@@ -1,12 +1,3 @@
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({
-    TeX: {
-      equationNumbers: { autoNumber: "all" },
-      tagSide: "right",  // Ensures tags are on the right
-      tagIndent: "0em"   // Adjusts spacing between equation and tag
-    }
-  });
-</script>
 # Preliminary remarks
 
 * Text blocks / text parts that are introduced with "**Mathematical note:**" can be skipped. 
@@ -332,14 +323,26 @@ The previous subsection shows that any Latin square $L$ (of size `4×4`) transfo
 Graphically expressed:
 ```math
 $$
-  L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,  \tag{1}
+  \quad L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,  \tag{1}
 $$
 ```
 where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
-one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. The inverted process is
+one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. 
+> [!NOTE]
+> **Mathematical note:** Given $L$ the column permutation $c$, 
+> the row permutation $r$ (of the last three rows!) and the Basic Latin square $B$ are *uniquely determinded*:
+>  
+> Applying to $L$ a column permutation different from that $c$ would result in a Latin square whose first row 
+> is not in the right order `1 2 3 4` 
+> (and this can not be corrected by any row permutation that changes at most the second, third and forth row).
+> Thus $c$ is uniquely determined. 
+>   
+> For similar reasons also the row permutation $r$ is uniquely determined. Consequently also $B$, resulting from applying the uniquely determined column permutation $c$ and row permutations $r$ to $L$, is uniquely determined.
+
+The inverted process is
 ```math
 $$
-  L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,  \tag{2}
+  \quad L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,  \tag{2}
 $$
 ```
 where
@@ -367,14 +370,20 @@ $$
 > but that it is also producing every Latin square only once, avoiding producing duplicates:  
 >   
 > Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B} = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively.  
+> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively.  
 The set of corresponding column and row permutations (of the last three rows) are called $\Pi_4$ and $\Pi_3$, respectively.
 >   
 > The mapping given by  
 > $$\quad (B, p_r, p_c) \mapsto p_c\big(p_r(B)\big) = \text{ ``The Latin square that is obtained from }
 >   B \text{ by changing the order of its rows and columns according to the permutations} p_r \text{ and } p_c \text{''} 
 > $$  
-> is a bijection between the Cartesian Product $$\mathcal{B} \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
+> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$, since it is both 
+> surjective and injective:
+>   
+> The *surjectivity* follows directly from (2) above: An arbitrary Latin square $L \ in \mathcal{L}_4$ can be written in the form 
+> $L = \overline{c}\big( \overline{r}(B) \big)$, where $B \in \mathcal{B}$, $\overline{c} \in \Pi_4$ and $\overline{r} \in \Pi_3$.  
+> The *injectivity* follows in essence by the fact that a given
+Latin square $L$ (of size `4×4`) can be transformed into the form of a Basic Latin square by applying exactly one column permutation followed by exactly one row permutation (of the last three rows).
 >   
 > **Corollary:** In particular there are  
 > $$\quad |\mathcal{L}_4| 
