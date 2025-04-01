@@ -337,7 +337,9 @@ one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
 > (and this can not be corrected by any row permutation that changes at most the second, third and forth row).
 > Thus $c$ is uniquely determined. 
 >   
-> For similar reasons also the row permutation $r$ is uniquely determined. Consequently also $B$, resulting from applying the uniquely determined column permutation $c$ and the uniquely determined row permutations $r$ to $L$, is uniquely determined.
+> For similar reasons also the row permutation $r$ is uniquely determined. Consequently also $B$, 
+> resulting from applying the uniquely determined column permutation $c$ and the uniquely determined row permutations $r$ to $L$,
+> is uniquely determined.
 
 The inverted process is
 ```math
@@ -382,8 +384,8 @@ The set of corresponding column and row permutations (of the last three rows) ar
 >   
 > The *surjectivity* follows directly from (2) above: An arbitrary Latin square $L \ in \mathcal{L}_4$ can be written in the form 
 > $L = \overline{c}\big( \overline{r}(B) \big)$, where $B \in \mathcal{B}$, $\overline{c} \in \Pi_4$ and $\overline{r} \in \Pi_3$.  
-> The *injectivity* follows in essence by the fact that a given
-Latin square $L$ (of size `4×4`) can be transformed into the form of a Basic Latin square by applying exactly one column permutation followed by exactly one row permutation (of the last three rows).
+> The *injectivity* follows in essence by the previous mathematical note, stating that a given
+Latin square $L$ (of size `4×4`) can be transformed into the form of a Basic Latin square by applying exactly one particular column permutation followed by exactly one particular row permutation (of the last three rows).
 >   
 > **Corollary:** In particular there are  
 > $$\quad |\mathcal{L}_4| 
