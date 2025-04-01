@@ -2,10 +2,12 @@
 
 * Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
-  might be elucidating though, if mathematical notions like *bijective mapping* or *Cartesian Product* are known. 
+  might be elucidating though, if mathematical notions like *bijective mapping* or *Cartesian Product* are known.
 
 * It seems that Github Markdown does not always render LaTeX Code correctly, e.g. the 
   alignment of the matrix environment looks wrong for the first entry.
+  (Also the parser does not always seem to recognize LaTeX Code; 
+   Sorry for ugly linebreaks in the "Mathematical notes" as a workaround to that...)
 
 # Naming and task
 
@@ -377,11 +379,11 @@ $$
 > but that it is also producing every Latin square only once, avoiding producing duplicates: 
 >   
 > **Lemma:** Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $\Pi_4$ and $\Pi_3$, respectively.
+> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $4$ and $3$, respectively.
 >   
 > Then the mapping given by  
 > $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
-> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
+> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times 3 \times 4$$ and $$\mathcal{L}_4$$.
 >   
 > *Proof:* The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form $$L = \overline{c}\big( \overline{r}(B) \big),$$ where $$B \in \mathcal{B}$$, $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
 >  
@@ -397,7 +399,7 @@ $$
 >   $$\quad \tilde r\big(\tilde c(L)\big) = \tilde B$$ (again with every ingredients as in (1)!).  
 > By the uniqueness result from the previous mathematical note we get
 > $$c = \tilde c$$, $$r = \tilde r$$ and $$B = \tilde B$$. Consequently 
-> $$(B, p_\text{row}, p_\text{col}) = (\tilde B,\tilde p_\text{row}, \tilde p_\text{col})$$.
+> $$(B, p_\text{row}, p_\text{col}) = (\tilde B,\tilde p_\text{row}, \tilde p_\text{col})$$. QED.
 >   
 > The just proven bijectivity gives the nice side result that there are indeed $$576$$ Latin squares, 
 > explaining where this number is coming from.
@@ -408,7 +410,7 @@ $$
 >       = |\mathcal{B}| \cdot |\Pi_3| \cdot |\Pi_4| 
 >       = |\mathcal{B}| \cdot |\mathcal{P}_3| \cdot |\mathcal{P}_4| 
 >       = 4 \cdot 3! \cdot 4!
->       = 576$$
+>       = 576$$  
 > Latin squares of size `4×4`.
 
 
