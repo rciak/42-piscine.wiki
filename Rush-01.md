@@ -455,7 +455,7 @@ We set its four entries at once via the function
 e.g. `st_fill(row[0], "1423")` for setting the first row of a matrix, or  
 `st_fill(col_permut, "1023")` for setting a column (or row) permutation.
 
-## Modeling the four basic Latin squares 
+### Modeling the four basic Latin squares 
 
 The four basic Latin squares have `4 * 16` entries that we store in the three-dimensional array
 ```C
