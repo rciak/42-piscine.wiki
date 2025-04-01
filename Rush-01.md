@@ -374,18 +374,16 @@ $$
 
 > [!NOTE] 
 > **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) 
-> but that it is also producing every Latin square only once, avoiding producing duplicates:  
+> but that it is also producing every Latin square only once, avoiding producing duplicates: 
 >   
-> Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively.  
-The set of corresponding column and row permutations (of the last three rows) are called $\Pi_4$ and $\Pi_3$, respectively.
+> **Lemma:** Let $\mathcal{L}_4$ be the set of all 
+> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $\Pi_4$ and $\Pi_3$, respectively.
 >   
-> The mapping given by  
+> Then the mapping given by
 > $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
-> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$, since it is both 
-> surjective and injective:
+> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
 >   
-> The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form 
+> *Proof:* The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form 
 > $$L = \overline{c}\big( \overline{r}(B) \big)$$, where $$B \in \mathcal{B}$$, $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
 >  
 > To show the *injectivity* let 
