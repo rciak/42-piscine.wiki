@@ -413,46 +413,79 @@ $$
 >       = 576$$  
 > Latin squares of size `4×4`.
 
+
 ## Our algorithm and some implementation details
 
-We 
+# Our algorithm and some implementation details
+In the previous section we have solved the first and way hardest of the 
+[three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#how-we-tackled-the-problem)
+In this section we mention some implementation details in the next subsection before we formulate our algorithm in the last subsection.
 
-* Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
-* We calculate the outer boundary and compare it with the user input.
+ 
+## Sketch of the algorithm
+
+We formulate our algorithm according to the following items:
+* Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively.
+* Calculate the outer boundary of every just generated Latin square and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
 
 
+## Some remarks to the implementation
 
-# basic Data Stucture:
+We give some remarks to the actual implementation regarding the indexing (for permutations) and to the basic data structure we use throughout our algorithm, as well as how we modelled the four basic matrices.
 
-```
-char line[4]
-```
-is used to store
+### A note to the used indexing
+
+Typically for `C` we start indexing with `0`. E.g. the column permutation that swaps the first and the second column is hence encoded by `1 0 2 3` (instead of `2 1 3 4` as in the whole above explanation, being better suited there for didactical reasons).
+
+As entries of the Latin squares we keep of course the numbers `1`, `2`, `3`, `4`.
+
+
+### Basic data structure
+
+We work heavily with char arrays `char line[4]` of length 4. They are used to store
 
 * **permutations** of rows and columns,
 * **The rows** of a matrix,
 * each of the four **outer boundaries** given by the user.
 
-Set it via
+We set its four entries at once via the function
+```C
+  static void st_fill(char *line, char *values)
 ```
-set_line(char* line, char* str)
+e.g. `st_fill(row[0], "1423")` for setting the first row of a matrix, or  
+`st_fill(col_permut, "1023")` for setting a column (or row) permutation.
+
+## Modeling the four basic Latin squares 
+
+The four basic Latin squares have `4 * 16` entries that we store in the three-dimensional array
+```C
+  char the_matrix[NUM_OF_BASIC_MATRICES][SIZE][SIZE]
 ```
-e.g. `set_line(row[0], "1423")` for setting the first row of a matrix, or  
-`set_line(col_permut, "1023")` for setting a column (or row) permutation.
+E.g. `the_matrix[2]` represents the *third* basic Latin square (`C` indexing!),
+`the_matrix[2][0]` its first row, and `the_matrix[2][0][3]` the last entry in that row.
 
 
-## Our algorithm and some implementation details
+## Our Algorithm in Pseudo-code
+
+In essence the implementation follows the following algorithm:
+
+```math
+$$
+\begin{align*}
+  &\text{For each basic Matrix } B \text{ (of the four ones) do:}\\
+  &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
+  &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
+  &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
+  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
+  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
+  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
+\end{align*}
+$$
+```
 
 
-We
-* Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
-* We calculate the outer boundary and compare it with the user input.
-* If during this process we have a match, we have found a solution and print it and stop.  
-  Else we have no solution and print `Error` followed by a newline.
-
-So our algorithm reads in Pseudo-code:
 
 ```
 For every basic Matrix B do:
