@@ -1,3 +1,12 @@
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    TeX: {
+      equationNumbers: { autoNumber: "all" },
+      tagSide: "right",  // Ensures tags are on the right
+      tagIndent: "0em"   // Adjusts spacing between equation and tag
+    }
+  });
+</script>
 # Preliminary remarks
 
 * Text blocks / text parts that are introduced with "**Mathematical note:**" can be skipped. 
@@ -323,14 +332,14 @@ The previous subsection shows that any Latin square $L$ (of size `4×4`) transfo
 Graphically expressed:
 ```math
 $$
-L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,
+  L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,  \tag{1}
 $$
 ```
 where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
 one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. The inverted process is
 ```math
 $$
-L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,
+  L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,  \tag{2}
 $$
 ```
 where
@@ -354,18 +363,27 @@ $$
 ```
 
 > [!NOTE] 
-> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) but that it  is also producing every Latin square only once, avoiding producing duplicates:  
+> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) 
+> but that it is also producing every Latin square only once, avoiding producing duplicates:  
 >   
 > Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B} = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathfrak{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ (acting on the columns of `4×4` matrices) and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$ (acting on the last three rows of `4×4` matrices), respectively.  
+> Latin squares (of size `4×4`) and $\mathcal{B} = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively.  
+The set of corresponding column and row permutations (of the last three rows) are called $\Pi_4$ and $\Pi_3$, respectively.
 >   
 > The mapping given by  
-> $$\quad (B, p_r, p_c) \mapsto p_c\big(p_r(B)\big) = \text{``The Latin square that is obtained from }$$ 
-> $$
-      B \text{ by changing the order of its rows and columns according to the permutations} p_r \text{ and } p_c \text{''} 
-$$
-
-
+> $$\quad (B, p_r, p_c) \mapsto p_c\big(p_r(B)\big) = \text{ ``The Latin square that is obtained from }
+>   B \text{ by changing the order of its rows and columns according to the permutations} p_r \text{ and } p_c \text{''} 
+> $$  
+> is a bijection between the Cartesian Product $$\mathcal{B} \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
+>   
+> **Corollary:** In particular there are  
+> $$\quad |\mathcal{L}_4| 
+>       = |\mathcal{B} \times \Pi_3 \times \Pi_4| 
+>       = |\mathcal{B}| \cdot |\Pi_3| \cdot |\Pi_4| 
+>       = |\mathcal{B}| \cdot |\mathcal{P}_3| \cdot |\mathcal{P}_4| 
+>       = 4 \cdot 3! \cdot 4!
+>       = 576$$
+> Latin squares of size `4×4`.
 
 Taking into account that for a particular
 Latin square $L$ (of size `4×4`) there is exact one column permutation followed by exactly one row permutation (of the last three rows) that transforms $L$ into a Basic Latin square (of size `4×4`) one can show 
