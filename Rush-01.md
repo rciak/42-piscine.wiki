@@ -128,7 +128,7 @@ we also speak of $p$ more shortly as a **column permutation** and a **row permut
 > [!NOTE] 
 > **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
 
-### From an arbitrary Latin square to its associated basic Latin square
+## From an arbitrary Latin square to its associated basic Latin square
 
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. 
 
@@ -413,10 +413,10 @@ $$
 >       = 576$$  
 > Latin squares of size `4×4`.
 
-## 
+## Our algorithm and some implementation details
 
-We
-* generate all of them 
+We 
+
 * Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
 * We calculate the outer boundary and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
