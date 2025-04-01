@@ -337,7 +337,7 @@ one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
 > (and this can not be corrected by any row permutation that changes at most the second, third and forth row).
 > Thus $c$ is uniquely determined. 
 >   
-> For similar reasons also the row permutation $r$ is uniquely determined. Consequently also $B$, resulting from applying the uniquely determined column permutation $c$ and row permutations $r$ to $L$, is uniquely determined.
+> For similar reasons also the row permutation $r$ is uniquely determined. Consequently also $B$, resulting from applying the uniquely determined column permutation $c$ and the uniquely determined row permutations $r$ to $L$, is uniquely determined.
 
 The inverted process is
 ```math
