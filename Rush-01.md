@@ -324,7 +324,7 @@ $$
 ```
 Continuing the Sudoku like reasoning we find that $B$ must equal $B_1, B_2$ or $B_4$. QED.
 
-### Generate all Latin squares of size 4×4 from the basic Latin squares
+## Generate all Latin squares of size 4×4 from the basic Latin squares
 
 The previous subsection shows that any Latin square $L$ (of size `4×4`) transforms into one of the basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$ when ordering first their columns and afterwards their last three rows. 
 Graphically expressed:
