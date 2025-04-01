@@ -323,14 +323,14 @@ The previous subsection shows that any Latin square $L$ (of size `4×4`) transfo
 Graphically expressed:
 ```math
 $$
-  \quad L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,  \tag{1}
+  \quad L \overset{c}{{}\rightarrow} \tilde L \overset{r}{{}\rightarrow} B,  \qquad (1)
 $$
 ```
 where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
 one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. 
 > [!NOTE]
 > **Mathematical note:** Given $L$ the column permutation $c$, 
-> the row permutation $r$ (of the last three rows!) and the Basic Latin square $B$ are *uniquely determinded*:
+> the row permutation $r$ (of the last three rows!) and the Basic Latin square $B$ are *uniquely determined*:
 >  
 > Applying to $L$ a column permutation different from that $c$ would result in a Latin square whose first row 
 > is not in the right order `1 2 3 4` 
@@ -344,7 +344,7 @@ one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
 The inverted process is
 ```math
 $$
-  \quad L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,  \tag{2}
+  \quad L \overset{\overline{c}}{{}\leftarrow} \tilde L \overset{\overline{r}}{{}\leftarrow} B,  \qquad (2)
 $$
 ```
 where
@@ -376,16 +376,29 @@ $$
 The set of corresponding column and row permutations (of the last three rows) are called $\Pi_4$ and $\Pi_3$, respectively.
 >   
 > The mapping given by  
-> $$\quad (B, p_r, p_c) \mapsto p_c\big(p_r(B)\big) = \text{ ``The Latin square that is obtained from }
->   B \text{ by changing the order of its rows and columns according to the permutations} p_r \text{ and } p_c \text{''} 
-> $$  
+> $$\quad (B, p_\text{row}, p_\text{col}) \mapsto p_\text{col}\big(p_\text{row}(B)\big)$$  
 > is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$, since it is both 
 > surjective and injective:
 >   
-> The *surjectivity* follows directly from (2) above: An arbitrary Latin square $L \ in \mathcal{L}_4$ can be written in the form 
-> $L = \overline{c}\big( \overline{r}(B) \big)$, where $B \in \mathcal{B}$, $\overline{c} \in \Pi_4$ and $\overline{r} \in \Pi_3$.  
-> The *injectivity* follows in essence by the previous mathematical note, stating that a given
-Latin square $L$ (of size `4×4`) can be transformed into the form of a Basic Latin square by applying exactly one particular column permutation followed by exactly one particular row permutation (of the last three rows).
+> The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form 
+> $$L = \overline{c}\big( \overline{r}(B) \big)$$, where $$B \in \mathcal{B}$$, 
+> $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
+>
+> To show the *injectivity* let $$B, \tilde B \in \mathcal{B}_4$$, $$p_\text{row}, \tilde p_\text{row} \in \Pi_3$$ and 
+> $$p_\text{col}, \tilde p_\text{col} \in \Pi_4$$ with  
+>   $$\quad p_\text{col}\big(p_\text{row}(B)\big) = \tilde p_\text{col}\big(\tilde p_\text{row}(B)\big) =: L .\quad (3)$$
+> Setting 
+> $$c := p_\text{col}^{-1}$$, $$\tilde c := \tilde p_\text{col}^{-1}$$,
+> $$r := p_\text{row}^{-1}$$, $$\tilde r := \tilde p_\text{row}^{-1}$$         
+> equation $$(3)$$ can be rewritten via the two equations 
+>   $$\quad r\big(c(L)\big) = B$$ (with every ingredients as in (1)!) and  
+>   $$\quad \tilde r\big(\tilde c(L)\big) = \tilde B$$ (again with every ingredients as in (1)!).  
+> By the uniqueness result from the previous mathematical note we get
+> $$c = \tilde c$$, $$r = \tilde r$$ and $$B = \tilde B$$. Consequently 
+> $$(B, p_\text{row}, p_\text{col}) = (\tilde B,\tilde p_\text{row}, \tilde p_\text{col})$$.
+>   
+> The just proven bijectivity gives the nice side result that there are indeed $$576$$ Latin squares, 
+> explaining where this number is coming from.
 >   
 > **Corollary:** In particular there are  
 > $$\quad |\mathcal{L}_4| 
