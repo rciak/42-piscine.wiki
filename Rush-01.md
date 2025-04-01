@@ -1,3 +1,4 @@
+# Preliminary remarks
 
 * Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
@@ -57,7 +58,7 @@ The task can be split into three subtasks:
 2. Calculate the outer boundaries for all of them.
 3. Check if one of these outer boundaries matches the given outer boundaries. If yes take take the corresponding Latin square as solution. If no there is no solution.
 
-While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next Subsection.
+While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next section, before we turn to our Algorithm and some of its implementation details in the last section.
 
 # The four basic Latin squares of size `4×4` and their offsprings.
 
@@ -368,21 +369,21 @@ $$
   &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
-  &\quad\qquad\text{         Permute the columns of } \tilde L \text{according to } \gamma, \text{ calling the result } L.\\
+  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
 \end{align*}
 $$
 ```
 
 > [!NOTE] 
-> **Mathematical note:** One can prove that the above procedure not only does produce all Latin squares (of size `4×4`) 
-> but that it is also producing every Latin square only once, avoiding producing duplicates: 
+> **Mathematical note:** One can prove that the above procedure not only does creates all Latin squares (of size `4×4`) 
+> but that it is also provides all of these Latin squares only once, avoiding producing duplicates: 
 >   
 > **Lemma:** Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $4$ and $3$, respectively.
+> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $\Pi_4$ and $\Pi_3$, respectively.
 >   
 > Then the mapping given by  
 > $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
-> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times 3 \times 4$$ and $$\mathcal{L}_4$$.
+> is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
 >   
 > *Proof:* The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form $$L = \overline{c}\big( \overline{r}(B) \big),$$ where $$B \in \mathcal{B}$$, $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
 >  
@@ -412,14 +413,7 @@ $$
 >       = 576$$  
 > Latin squares of size `4×4`.
 
-
-## Doing the steps in the inverse way 
-
-
-## Generating the 576 Latin squares.
-
-576 = 4 * 4! * 3!
-
+## 
 
 We
 * generate all of them 
@@ -449,24 +443,8 @@ e.g. `set_line(row[0], "1423")` for setting the first row of a matrix, or
 `set_line(col_permut, "1023")` for setting a column (or row) permutation.
 
 
-# Method for generating all 4x4 Latin Squares
+## Our algorithm and some implementation details
 
-## basic Matrices
-
-All of the 576 Latin Squares can / will be generated from the following four basic matrices, by applying certain row permutations and column permutations on them. These are:
-
-`B_1 = ...`
-...
-
-## Notation for Permutations
-
-2134 
--->
-1234
-2431
-(upwards: Col 2 goes to Col 1 ... Col 4 to Col 2....)
-
-## Our algorithm
 
 We
 * Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
