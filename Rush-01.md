@@ -414,8 +414,6 @@ $$
 > Latin squares of size `4×4`.
 
 
-## Our algorithm and some implementation details
-
 # Our algorithm and some implementation details
 In the previous section we have solved the first and way hardest of the 
 [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#how-we-tackled-the-problem)
