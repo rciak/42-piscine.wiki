@@ -1,4 +1,3 @@
-# Preliminary remarks
 
 * Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
@@ -271,8 +270,8 @@ $$
 ```
 
 *Sketch of proof:*
-$B_1, B_2, B_3$ and $B_4$ are obviously Basic Latin squares (of size `4×4`).
-To the contrary consider now an arbitrary Basic Latin square
+$B_1, B_2, B_3$ and $B_4$ are obviously basic Latin squares (of size `4×4`).
+To the contrary consider now an arbitrary basic Latin square
 ```math
 $$
 \begin{bmatrix}
@@ -324,9 +323,9 @@ $$
 ```
 Continuing the Sudoku like reasoning we find that $B$ must equal $B_1, B_2$ or $B_4$. QED.
 
-### Generate all Latin squares of size 4×4 from the Basic Latin squares
+### Generate all Latin squares of size 4×4 from the basic Latin squares
 
-The previous subsection shows that any Latin square $L$ (of size `4×4`) transforms into one of the Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$ when ordering first their columns and afterwards their last three rows. 
+The previous subsection shows that any Latin square $L$ (of size `4×4`) transforms into one of the basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$ when ordering first their columns and afterwards their last three rows. 
 Graphically expressed:
 ```math
 $$
@@ -334,10 +333,10 @@ $$
 $$
 ```
 where $c$ is a column permutation, $r$ is a row permutation of the last three rows and $B$ is
-one of the four Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. 
+one of the four basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$. 
 > [!NOTE]
 > **Mathematical note:** Given $L$ the column permutation $c$, 
-> the row permutation $r$ (of the last three rows!) and the Basic Latin square $B$ are *uniquely determined*:
+> the row permutation $r$ (of the last three rows!) and the basic Latin square $B$ are *uniquely determined*:
 >  
 > Applying to $L$ a column permutation different from that $c$ would result in a Latin square whose first row 
 > is not in the right order `1 2 3 4` 
@@ -359,13 +358,13 @@ where
 * $\overline{c}$ is the column permutation invers to $c$, i.e. $\overline{c}$ is changing columns such that the effect of $c$ is undone.
 
 In essence the inverse process states: The arbitrary Latin square can be generated
-from its associated Basic Latin square, being one of the Basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
+from its associated basic Latin square, being one of the basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
   
 Thus a solution for the first subtask of generating all 576 Latin squares (of size `4×4`) is found:
 ```math
 $$
 \begin{align*}
-  &\text{For each Basic Matrix } B \text{ (of the four ones) do:}\\
+  &\text{For each basic Matrix } B \text{ (of the four ones) do:}\\
   &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
@@ -379,7 +378,7 @@ $$
 > but that it is also producing every Latin square only once, avoiding producing duplicates: 
 >   
 > **Lemma:** Let $\mathcal{L}_4$ be the set of all 
-> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all Basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $4$ and $3$, respectively.
+> Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $4$ and $3$, respectively.
 >   
 > Then the mapping given by  
 > $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
@@ -424,14 +423,14 @@ $$
 
 We
 * generate all of them 
-* Generate all Latin squares from the Basic Matrices by applying suitable permutations on their rows and columns, respectively.
+* Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
 * We calculate the outer boundary and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
 
 
 
-# Basic Data Stucture:
+# basic Data Stucture:
 
 ```
 char line[4]
@@ -452,7 +451,7 @@ e.g. `set_line(row[0], "1423")` for setting the first row of a matrix, or
 
 # Method for generating all 4x4 Latin Squares
 
-## Basic Matrices
+## basic Matrices
 
 All of the 576 Latin Squares can / will be generated from the following four basic matrices, by applying certain row permutations and column permutations on them. These are:
 
@@ -470,7 +469,7 @@ All of the 576 Latin Squares can / will be generated from the following four bas
 ## Our algorithm
 
 We
-* Generate all Latin squares from the Basic Matrices by applying suitable permutations on their rows and columns, respectively.
+* Generate all Latin squares from the basic Matrices by applying suitable permutations on their rows and columns, respectively.
 * We calculate the outer boundary and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
@@ -478,7 +477,7 @@ We
 So our algorithm reads in Pseudo-code:
 
 ```
-For every Basic Matrix B do:
+For every basic Matrix B do:
    For each row-permutations `row_perm` from `0123`, `0132`, `0213`, `0231`, `0312`, `0321` do:
       Permute the rows of B: `C = permut_rows(row_perm, B)`
       For each column permutation `col_perm` (all 4! = 24) do:
