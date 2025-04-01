@@ -1,6 +1,6 @@
 # Preliminary remarks
 
-* Text blocks / text parts that are introduced with "**Mathematical note:**" can be skipped. 
+* Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
   might be elucidating though, if mathematical notions like *bijective mapping* or *Cartesian Product* are known. 
 
@@ -58,14 +58,14 @@ The task can be split into three subtasks:
 
 While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next Subsection.
 
-# The four Basic Latin squares of size `4×4` and their offsprings.
+# The four basic Latin squares of size `4×4` and their offsprings.
 
-We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four Basic Latin squares
+We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four basic Latin squares
 $B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
 
 * A practical *notation for* the *permutations* that describe the change of the order of a Latin squares columns and (last three) rows,
-* The process of how to come *from an arbitrary Latin square* of size `4×4` *to its associated Basic Latin square*,
-* How inverting that process allows to *generate all Latin squares of size `4×4` from these four Basic Latin squares*.
+* The process of how to come *from an arbitrary Latin square* of size `4×4` *to its associated basic Latin square*,
+* How inverting that process allows to *generate all Latin squares of size `4×4` from these four basic Latin squares*.
 
 ## A practical notion for permutations
 
@@ -126,7 +126,7 @@ we also speak of $p$ more shortly as a **column permutation** and a **row permut
 > [!NOTE] 
 > **Mathematical note:** Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
 
-### From an arbitrary Latin square to its associated Basic Latin square
+### From an arbitrary Latin square to its associated basic Latin square
 
 Let subsequently $L$ denote an arbitrary `4×4` Latin square. 
 
@@ -225,7 +225,12 @@ $$
 $$
 ```
 
-is called ***Basic Latin square*** (of size `4×4`).
+is called ***basic Latin square*** (of size `4×4`).
+
+> [!NOTE]
+> The notion *basic Latin square* (or rather *basic Matrix*) came up while the Rush 01 Project was done. A more common name is *reduced Latin square*, cf. the corresponding section in a [Wikipedia Article][wiki_latin_square_reduced_form].
+
+[wiki_latin_square_reduced_form]: https://en.wikipedia.org/w/index.php?title=Latin_square&oldid=1273465655#Reduced_form
 
 **Theorem**:
 There are exactly four basic Latin squares, namely
@@ -376,21 +381,21 @@ $$
 The set of corresponding column and row permutations (of the last three rows) are called $\Pi_4$ and $\Pi_3$, respectively.
 >   
 > The mapping given by  
-> $$\quad (B, p_\text{row}, p_\text{col}) \mapsto p_\text{col}\big(p_\text{row}(B)\big)$$  
+> $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
 > is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$, since it is both 
 > surjective and injective:
 >   
 > The *surjectivity* follows directly from (2) above: An arbitrary Latin square $$L \in \mathcal{L}_4$$ can be written in the form 
-> $$L = \overline{c}\big( \overline{r}(B) \big)$$, where $$B \in \mathcal{B}$$, 
-> $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
->
-> To show the *injectivity* let $$B, \tilde B \in \mathcal{B}_4$$, $$p_\text{row}, \tilde p_\text{row} \in \Pi_3$$ and 
-> $$p_\text{col}, \tilde p_\text{col} \in \Pi_4$$ with  
->   $$\quad p_\text{col}\big(p_\text{row}(B)\big) = \tilde p_\text{col}\big(\tilde p_\text{row}(B)\big) =: L .\quad (3)$$
+> $$L = \overline{c}\big( \overline{r}(B) \big)$$, where $$B \in \mathcal{B}$$, $$\overline{c} \in \Pi_4$$ and $$\overline{r} \in \Pi_3$$.
+>  
+> To show the *injectivity* let 
+> $$B, \tilde B \in \mathcal{B}\_4$$, $$p_\text{row}, \tilde p\_\text{row} \in \Pi_3$$ 
+> and $$p_\text{col}, \tilde p_\text{col} \in \Pi_4$$ with  
+> $$\quad p_\text{col}\big(p_\text{row}(B)\big) = \tilde p_\text{col}\big(\tilde p_\text{row}(B)\big) =: L .\quad (3)$$  
 > Setting 
 > $$c := p_\text{col}^{-1}$$, $$\tilde c := \tilde p_\text{col}^{-1}$$,
-> $$r := p_\text{row}^{-1}$$, $$\tilde r := \tilde p_\text{row}^{-1}$$         
-> equation $$(3)$$ can be rewritten via the two equations 
+> $$r := p_\text{row}^{-1}$$, $$\tilde r := \tilde p_\text{row}^{-1}$$
+> equation $$(3)$$ can be rewritten via the two equations  
 >   $$\quad r\big(c(L)\big) = B$$ (with every ingredients as in (1)!) and  
 >   $$\quad \tilde r\big(\tilde c(L)\big) = \tilde B$$ (again with every ingredients as in (1)!).  
 > By the uniqueness result from the previous mathematical note we get
@@ -408,68 +413,6 @@ The set of corresponding column and row permutations (of the last three rows) ar
 >       = 4 \cdot 3! \cdot 4!
 >       = 576$$
 > Latin squares of size `4×4`.
-
-Taking into account that for a particular
-Latin square $L$ (of size `4×4`) there is exact one column permutation followed by exactly one row permutation (of the last three rows) that transforms $L$ into a Basic Latin square (of size `4×4`) one can show 
-
-Let `$mathcal{L}_4$` be the set of all 
-4XXX4
-Latin squares.
-//Set of basic matrices//
-//Set P_4 of permutation  
-// ++ P_3
-
-The mapping given by
-   L mapsto (p_c, p_r, N)
-is a bijection 
-between  
-...
-and 
-...Cartesian Product
-
-
-In particular there are 4! * 3! * 4 = 576 Latin squares of size
-4XXX4.  
-
-
-Mathematically one could make this more sound by *interpreting* sequences like `1 4 3 2` one time as a *permutation*, i.e. a bijective mapping $\lbrace 1, 2, 3, 4\rbrace \to \lbrace 1, 2, 3, 4\rbrace$, and another time as a *column permutation* or *row permutation*, respectively, i.e. in the sense of a bijective mapping on the set of all Latin squares of size `4×4` that changes columns or rows, respectively.
-
-
-
-**Summary**: 
-Every
-4XXX4
-Latin square `L` can be transformed into one of the Latin squares 
-B_1, ...
-by first applying a permutation `p_c` to its four columns, and then applying a permutation `p_r` to its *last three* rows.
-
-*Remark*: Note therein that there is exactly one column permutation `p_c`, that transforms `L` to the form `M` and exactly one row permutation that transforms `M` to the form `N`.
-
-
-### A mathematical note
-
-This subsection is not necessary for understanding the stuff explained in the next section. For readers that are familiar with the mathematical concepts of *Cartesian Products of Sets* and *Bijections* it might though be elucidating to read it, e.g. because it explains why there are exactly 576 Latin squares of size 
-4XXX4.  
-
-**Mathematical Note**:
-Let `$mathcal{L}_4$` be the set of all 
-4XXX4
-Latin squares.
-//Set of basic matrices//
-//Set P_4 of permutation  
-// ++ P_3
-
-The mapping given by
-   L mapsto (p_c, p_r, N)
-is a bijection 
-between  
-...
-and 
-...Cartesian Product
-
-
-In particular there are 4! * 3! * 4 = 576 Latin squares of size
-4XXX4.  
 
 
 ## Doing the steps in the inverse way 
