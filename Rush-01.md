@@ -1,6 +1,9 @@
 # Overview
 
-This text presents the ideas behind our Code for the Rush 01 Project (Feb Piscine, 2025, joint work with ).
+This text presents the ideas behind our Code for the Rush 01 Project 
+(Feb Piscine, 2025, joint work with [Arsela Bita](https://github.com/arselabita)
+and 
+).
 In facultative mathematical sections it is also shown that and why there are $576$ Latin squares of size `4×4`.
 
 After giving some technical remarks in the subsequent first subsection, we describe our approach to the Rush 01 Project in the second subsection, outlining the rest of the text as well.
