@@ -1,5 +1,8 @@
 # Preliminary remarks
 
+* This text presents the ideas behind our Code for the Rush 01 Project (Feb Piscine 2025, joint work with
+  )  
+
 * Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
   might be elucidating though, if mathematical notions like *bijective mapping* or *Cartesian Product* are known.
@@ -63,7 +66,7 @@ While the second and the third step can be done quite straightforward, the first
 # The four basic Latin squares of size `4×4` and their offsprings.
 
 We shall see that all 576 Latin squares of size `4×4` can be regarded as variations of four basic Latin squares
-$B_1, B_2, B_3, B_4$. This variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
+$B_1, B_2, B_3, B_4$. These variations consist of changing the order of their respective columns and rows. More precisely the following is described in this section: 
 
 * A practical *notation for* the *permutations* that describe the change of the order of a Latin squares columns and (last three) rows,
 * The process of how to come *from an arbitrary Latin square* of size `4×4` *to its associated basic Latin square*,
