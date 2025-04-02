@@ -369,7 +369,7 @@ Thus a solution for the first subtask of generating all 576 Latin squares (of si
 $$
 \begin{align*}
   &\text{For each basic Latin square } B \text{ (of the four ones) do:}\\
-  &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
+  &\quad\text{   For each row-permutation } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
   &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
@@ -473,7 +473,7 @@ In essence our method goes like this:
 $$
 \begin{align*}
   &\text{For each basic Latin square } B \text{ (of the four ones) do:}\\
-  &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
+  &\quad\text{   For each row-permutation } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
   &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
