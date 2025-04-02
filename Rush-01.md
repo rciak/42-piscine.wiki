@@ -215,7 +215,7 @@ $$
 $$
 ```
 
-The `4×4` Latin squares that look like $B$ play a crucial role in our algorithm and get therefore a name.
+Those `4×4` Latin squares that look like $B$ play a crucial role in our algorithm and get therefore a name.
 
 **Definition**:
 Every `4×4` Latin square of the form 
