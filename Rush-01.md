@@ -415,27 +415,24 @@ $$
 
 
 # Our algorithm and some implementation details
-In the previous section we have solved the first and way hardest of the 
+After having solved the first and way hardest of the 
 [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#how-we-tackled-the-problem)
-In this section we mention some implementation details in the next subsection before we formulate our algorithm in the last subsection.
+in the previous section we can complete our algorithm by complementing it according to the following items:
 
- 
-## Sketch of the algorithm
-
-We formulate our algorithm according to the following items:
 * Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively.
 * Calculate the outer boundary of every just generated Latin square and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
 
+Before we formulate our algorithm in pseudocode we will go into some implementation details in the following subsection. 
 
 ## Some remarks to the implementation
 
-We give some remarks to the actual implementation regarding the indexing (for permutations) and to the basic data structure we use throughout our algorithm, as well as how we modelled the four basic matrices.
+We give some remarks to the actual implementation regarding the *indexing* (e.g. for permutations and Latin squares) and to the *basic data structure* we use throughout our algorithm, as well as how we *modelled* the *four basic Latin squares*.
 
-### A note to the used indexing
+### A note to the used indexing (`C` style)
 
-Typically for `C` we start indexing with `0`. E.g. the column permutation that swaps the first and the second column is hence encoded by `1 0 2 3` (instead of `2 1 3 4` as in the whole above explanation, being better suited there for didactical reasons).
+Typically for `C` we start indexing with `0`. E.g. the column permutation that swaps the first and the second column is hence encoded by `1 0 2 3` (instead of `2 1 3 4` as in the whole theoretical considerations above, being better suited there for didactical reasons).
 
 As entries of the Latin squares we keep of course the numbers `1`, `2`, `3`, `4`.
 
@@ -448,7 +445,7 @@ We work heavily with char arrays `char line[4]` of length 4. They are used to st
 * **The rows** of a matrix,
 * each of the four **outer boundaries** given by the user.
 
-We set its four entries at once via the function
+To keep the Code short and as easy to read as possible we set its four entries at once via the function
 ```C
   static void st_fill(char *line, char *values)
 ```
@@ -461,7 +458,7 @@ The four basic Latin squares have `4 * 16` entries that we store in the three-di
 ```C
   char the_matrix[NUM_OF_BASIC_MATRICES][SIZE][SIZE]
 ```
-E.g. `the_matrix[2]` represents the *third* basic Latin square (`C` indexing!),
+Using the mentioned `C` style indexing, e.g. `the_matrix[2]` represents the *third* basic Latin square,
 `the_matrix[2][0]` its first row, and `the_matrix[2][0][3]` the last entry in that row.
 
 
