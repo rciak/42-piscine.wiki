@@ -1,9 +1,6 @@
 # Overview
 
-This text presents the ideas behind our Code for the Rush 01 Project 
-(Feb Piscine, 2025, joint work with [Arsela Bita](https://github.com/arselabita)
-and 
-).
+This text presents the ideas behind our Code for the Rush 01 Project (Feb Piscine, 2025, joint work with ).
 In facultative mathematical sections it is also shown that and why there are $576$ Latin squares of size `4×4`.
 
 After giving some technical remarks in the subsequent first subsection, we describe our approach to the Rush 01 Project in the second subsection, outlining the rest of the text as well.
@@ -60,9 +57,7 @@ $$
 $$
 ```
 
-#### General approach
-
-The task can be split into three subtasks:
+**General approach:** The task can be split into three subtasks:
 
 1. Find a way to get all of the 576 Latin squares of size `4×4`.
 2. Calculate the outer boundaries for all of them.
@@ -427,7 +422,7 @@ $$
 
 # Our algorithm and some implementation details
 After having solved the first and way hardest of the 
-  [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#general-approach)
+[three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#some-naming-and-description-of-the-general-approach)
 in the previous section we can take the other steps into account to complete our algorithm:
 
 * Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively. (Solved in the theoretical considerations above.)
