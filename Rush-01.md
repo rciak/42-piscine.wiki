@@ -365,7 +365,7 @@ Thus a solution for the first subtask of generating all 576 Latin squares (of si
 ```math
 $$
 \begin{align*}
-  &\text{For each basic Matrix } B \text{ (of the four ones) do:}\\
+  &\text{For each basic Latin square } B \text{ (of the four ones) do:}\\
   &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
@@ -417,9 +417,9 @@ $$
 # Our algorithm and some implementation details
 After having solved the first and way hardest of the 
 [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#how-we-tackled-the-problem)
-in the previous section we can complete our algorithm by complementing it according to the following items:
+in the previous section we can take the other steps into account to complete our algorithm:
 
-* Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively.
+* Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively. (Solved in the theoretical considerations above.)
 * Calculate the outer boundary of every just generated Latin square and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
@@ -464,33 +464,38 @@ Using the mentioned `C` style indexing, e.g. `the_matrix[2]` represents the *thi
 
 ## Our Algorithm in Pseudo-code
 
-In essence the implementation follows the following algorithm:
+In essence our method goes like this:
 
 ```math
 $$
 \begin{align*}
-  &\text{For each basic Matrix } B \text{ (of the four ones) do:}\\
+  &\text{For each basic Latin square } B \text{ (of the four ones) do:}\\
   &\quad\text{   For each row-permutations } \rho \text{ of the last three rows (3! = 6 many) do:}\\
   &\qquad\text{      Permute the rows of } B \text{ according to } \rho, \text{calling the result } \tilde{L}.\\
   &\qquad\text{      For each column permutation } \gamma \text{ (all 4! = 24) do:}\\
   &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
-  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
-  &\quad\qquad\text{         Permute the columns of } \tilde L \text{ according to } \gamma, \text{ calling the result } L.\\
+  &\quad\qquad\text{         Calculate the outer boundaries of } L \text{ and compare them with the user input: }  \\
+  &\quad\qquad\text{         If they match print the solution and stop. }
 \end{align*}
 $$
 ```
 
-
+Finally comes our algorithm in a way being already quite close to the actual implementation: 
 
 ```
-For every basic Matrix B do:
-   For each row-permutations `row_perm` from `0123`, `0132`, `0213`, `0231`, `0312`, `0321` do:
-      Permute the rows of B: `C = permut_rows(row_perm, B)`
-      For each column permutation `col_perm` (all 4! = 24) do:
-         Permute the columns of C: `D = permut_cols(col_perm, C)`
-         Calculate the four outer boundaries `N`, `E`, `S`, `W` of `D` and  compare them with the user input:
-         If all outer boundaries `N`, `E`, `S`, `W` match their corresponding counterpart from the user input
-           print `D` (followed by a newline)
-           stop
-
-Print `Error`
+FOR EACH basic matrix  B  DO  
+   FOR EACH ROW-PERMUTATION  row_perm  IN {0123, 0132, 0213, 0231, 0312, 0321} DO  
+      SET C = permut_rows(row_perm, B)  
+      FOR EACH COLUMN-PERMUTATION  col_perm  DO  
+         SET D = PERMUTE_COLUMNS(col_perm, C)  
+         CALCULATE the-four-outer-boundaries OF D  
+         IF the-four-outer-boundaries MATCH user-input THEN  
+            PRINT D  
+            PRINT NEWLINE
+            STOP  
+         ENDIF  
+      ENDFOR  
+   ENDFOR  
+ENDFOR  
+PRINT "Error"
+```
