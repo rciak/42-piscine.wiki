@@ -238,7 +238,7 @@ is called ***basic Latin square*** (of size `4×4`).
 [wiki_latin_square_reduced_form]: https://en.wikipedia.org/w/index.php?title=Latin_square&oldid=1273465655#Reduced_form
 
 **Theorem**:
-There are exactly four basic Latin squares, namely
+There are exactly four basic Latin squares (of size `4×4`), namely
 
 ```math
 $$
