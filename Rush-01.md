@@ -1,7 +1,11 @@
-# Preliminary remarks
+# Overview
 
-* This text presents the ideas behind our Code for the Rush 01 Project (Feb Piscine 2025, joint work with
-  )  
+This text presents the ideas behind our Code for the Rush 01 Project (Feb Piscine, 2025, joint work with ).
+In facultative mathematical sections it is also shown that and why there are $576$ Latin squares of size `4×4`.
+
+After giving some technical remarks in the subsequent first subsection, we describe our approach to the Rush 01 Project in the second subsection, outlining the rest of the text as well.
+
+## Preliminary remarks
 
 * Text parts that are introduced with "**Mathematical note:**" can be skipped. 
   Reading them 
@@ -12,7 +16,7 @@
   (Also the parser does not always seem to recognize LaTeX Code; 
    Sorry for ugly linebreaks in the "Mathematical notes" as a workaround to that...)
 
-# Naming and task
+## Some naming and description of the general approach
 
 Consider four **outer boundaries** like
 ```math
@@ -53,9 +57,7 @@ $$
 $$
 ```
 
-# How we tackled the problem
-
-The task can be split into three subtasks:
+**General approach:** The task can be split into three subtasks:
 
 1. Find a way to get all of the 576 Latin squares of size `4×4`.
 2. Calculate the outer boundaries for all of them.
@@ -379,7 +381,7 @@ $$
 
 > [!NOTE] 
 > **Mathematical note:** One can prove that the above procedure not only does creates all Latin squares (of size `4×4`) 
-> but that it is also provides all of these Latin squares only once, avoiding producing duplicates: 
+> but that it also provides each of these Latin squares only once, avoiding producing duplicates: 
 >   
 > **Notations:** Let $\mathcal{L}_4$ be the set of all 
 > Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $\Pi_4$ and $\Pi_3$, respectively.
