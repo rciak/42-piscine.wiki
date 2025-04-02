@@ -57,7 +57,9 @@ $$
 $$
 ```
 
-**General approach:** The task can be split into three subtasks:
+#### General approach
+
+The task can be split into three subtasks:
 
 1. Find a way to get all of the 576 Latin squares of size `4×4`.
 2. Calculate the outer boundaries for all of them.
@@ -422,7 +424,7 @@ $$
 
 # Our algorithm and some implementation details
 After having solved the first and way hardest of the 
-[three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#how-we-tackled-the-problem)
+  [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#general-approach)
 in the previous section we can take the other steps into account to complete our algorithm:
 
 * Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively. (Solved in the theoretical considerations above.)
