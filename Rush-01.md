@@ -381,10 +381,10 @@ $$
 > **Mathematical note:** One can prove that the above procedure not only does creates all Latin squares (of size `4×4`) 
 > but that it is also provides all of these Latin squares only once, avoiding producing duplicates: 
 >   
-> **Lemma:** Let $\mathcal{L}_4$ be the set of all 
+> **Notations:** Let $\mathcal{L}_4$ be the set of all 
 > Latin squares (of size `4×4`) and $\mathcal{B}_4 = \lbrace B_1, B_2, B_3, B_4 \rbrace$ the set of all basic Latin squares (of size `4×4`). Further let $\mathcal{P}_4$ and $\mathcal{P}_3$, respectively, denote the set of permutations $\lbrace 1,2,3,4 \rbrace \to \lbrace 1,2,3,4 \rbrace$ and the set of permutations $\lbrace 2,3,4 \rbrace \to \lbrace 2,3,4\rbrace$, respectively. Finally refer to the set of corresponding column and row permutations (of the last three rows) by $\Pi_4$ and $\Pi_3$, respectively.
->   
-> Then the mapping given by  
+>
+> **Lemma:** The mapping given by  
 > $$\quad (B, p_\text{row}, p_{\text{col}}) \mapsto p_{\text{col}}\big(p_{\text{row}}(B)\big)$$  
 > is a bijection between the Cartesian Product $$\mathcal{B}_4 \times \Pi_3 \times \Pi_4$$ and $$\mathcal{L}_4$$.
 >   
@@ -400,8 +400,9 @@ $$
 > equation $$(3)$$ can be rewritten via the two equations  
 >   $$\quad r\big(c(L)\big) = B$$ (with every ingredients as in (1)!) and  
 >   $$\quad \tilde r\big(\tilde c(L)\big) = \tilde B$$ (again with every ingredients as in (1)!).  
-> By the uniqueness result from the previous mathematical note we get
-> $$c = \tilde c$$, $$r = \tilde r$$ and $$B = \tilde B$$. Consequently 
+> By the uniqueness result from the previous mathematical note we get $$B = \tilde B$$ and
+> $$c = \tilde c$$, $$r = \tilde r$$. 
+> Consequently $$p_\text{col} = \tilde p_\text{col}$$, $$p_\text{row} = \tilde p_\text{row}$$ and hence
 > $$(B, p_\text{row}, p_\text{col}) = (\tilde B,\tilde p_\text{row}, \tilde p_\text{col})$$. QED.
 >   
 > The just proven bijectivity gives the nice side result that there are indeed $$576$$ Latin squares, 
@@ -429,13 +430,13 @@ in the previous section we can take the other steps into account to complete our
 
 Before we formulate our algorithm in pseudocode we will go into some implementation details in the following subsection. 
 
-## Some remarks to the implementation
+## Some remarks on the implementation
 
 We give some remarks to the actual implementation regarding the *indexing* (e.g. for permutations and Latin squares) and to the *basic data structure* we use throughout our algorithm, as well as how we *modelled* the *four basic Latin squares*.
 
 ### A note to the used indexing (`C` style)
 
-Typically for `C` we start indexing with `0`. E.g. the column permutation that swaps the first and the second column is hence encoded by `1 0 2 3` (instead of `2 1 3 4` as in the whole theoretical considerations above, being better suited there for didactical reasons).
+Typically for `C` we start indexing with `0`. E.g. the column permutation that swaps the first and the second column is hence encoded by `1 0 2 3` (instead of `2 1 3 4` as in the whole theoretical considerations above, being there the better choice for didactical reasons).
 
 As entries of the Latin squares we keep of course the numbers `1`, `2`, `3`, `4`.
 
