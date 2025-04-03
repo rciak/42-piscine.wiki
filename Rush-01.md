@@ -431,7 +431,7 @@ After having solved the first and way hardest of the
   [three subtasks](https://github.com/rciak/42-piscine/wiki/Rush-01#general-approach)
 in the previous section we can take the other steps into account to complete our algorithm:
 
-* Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively. (Solved in the theoretical considerations above.)
+* Generate all Latin squares from the basic Matrices one by one by applying suitable permutations on their rows and columns, respectively.
 * Calculate the outer boundary of every just generated Latin square and compare it with the user input.
 * If during this process we have a match, we have found a solution and print it and stop.  
   Else we have no solution and print `Error` followed by a newline.
