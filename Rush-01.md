@@ -1,10 +1,11 @@
 # Overview
 
 This text presents the ideas behind our Code for the Rush 01 Project 
-(Feb Piscine, 2025, joint work with [Arsela Bita][github_arsela] and Leonardo Bertonasco).
+(Feb Piscine, 2025, joint work with [Arsela Bita][github_arsela] and [Leonardo Bertonasco][github_leberton].
 In facultative mathematical sections it is also shown that and why there are $576$ Latin squares of size `4×4`.
 
-[github_arsela]: https://github.com/arselabita
+  [github_arsela]: https://github.com/arselabita  
+  [github_leberton]: https://github.com/LeoTrain
 
 After giving some technical remarks in the subsequent first subsection, we describe our approach to the Rush 01 Project in the second subsection, outlining the rest of the text as well.
 
