@@ -69,7 +69,7 @@ The task can be split into three subtasks:
 2. Calculate the outer boundaries for all of them.
 3. Check if one of these outer boundaries matches the given outer boundaries. If yes take take the corresponding Latin square as solution. If no there is no solution.
 
-While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next section, before we turn to our Algorithm and some of its implementation details in the last section.
+While the second and the third step can be done quite straightforward, the first step is much harder. Therefore we describe in more detail how we solved that first subtask in the next section, before we turn to our algorithm and some of its implementation details in the last section.
 
 # The four basic Latin squares of size `4×4` and their offsprings.
 
