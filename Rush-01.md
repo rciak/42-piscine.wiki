@@ -369,7 +369,7 @@ where
 * $\overline{r}$ is the row permutation invers to $r$, i.e. $\overline{r}$ is changing rows such that the effect of $r$ is undone,
 * $\overline{c}$ is the column permutation invers to $c$, i.e. $\overline{c}$ is changing columns such that the effect of $c$ is undone.
 
-In essence the inverse process states: The arbitrary Latin square can be generated
+In essence the inverse process states: Every Latin square can be generated
 from its associated basic Latin square, being one of the basic Latin squares $B_1$, $B_2$, $B_3$ or $B_4$.
   
 Thus a solution for the first subtask of generating all 576 Latin squares (of size `4×4`) is found:
