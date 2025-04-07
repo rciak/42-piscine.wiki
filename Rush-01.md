@@ -509,5 +509,5 @@ FOR EACH basic matrix  B  DO
       ENDFOR  
    ENDFOR  
 ENDFOR  
-PRINT "Error"
+PRINT "Error\n"
 ```
