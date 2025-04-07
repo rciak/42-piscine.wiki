@@ -401,7 +401,7 @@ $$
 > To show the *injectivity* let 
 > $$B, \tilde B \in \mathcal{B}\_4$$, $$p_\text{row}, \tilde p\_\text{row} \in \Pi_3$$ 
 > and $$p_\text{col}, \tilde p_\text{col} \in \Pi_4$$ with  
-> $$\quad p_\text{col}\big(p_\text{row}(B)\big) = \tilde p_\text{col}\big(\tilde p_\text{row}(B)\big) =: L .\quad (3)$$  
+> $$\quad p_\text{col}\big(p_\text{row}(B)\big) = \tilde p_\text{col}\big(\tilde p_\text{row}(\tilde B)\big) =: L .\quad (3)$$  
 > Setting 
 > $$c := p_\text{col}^{-1}$$, $$\tilde c := \tilde p_\text{col}^{-1}$$,
 > $$r := p_\text{row}^{-1}$$, $$\tilde r := \tilde p_\text{row}^{-1}$$
